@@ -1,0 +1,36 @@
+{
+  "name": "Global English Academy",
+  "shortName": "GEA",
+  "tagline": "Learn English. Build confidence. Achieve excellence.",
+  "description": "A warm, ambitious English academy for learners aged 4 to adult. Small classes, expert teachers and a clear path from first words to exam success.",
+  "founded": 2012,
+  "email": "hello@globalenglishacademy.com",
+  "admissionsEmail": "admissions@globalenglishacademy.com",
+  "phone": "+44 20 7946 0958",
+  "phoneHref": "+442079460958",
+  "address": {
+    "line1": "24 Kingsway Court",
+    "line2": "Riverside",
+    "city": "London",
+    "postcode": "SE1 7AB",
+    "country": "United Kingdom"
+  },
+  "hours": [
+    { "days": "Monday – Friday", "time": "09:00 – 19:30" },
+    { "days": "Saturday", "time": "09:00 – 16:00" },
+    { "days": "Sunday", "time": "Closed" }
+  ],
+  "social": [
+    { "label": "Instagram", "href": "https://www.instagram.com/" },
+    { "label": "Facebook", "href": "https://www.facebook.com/" },
+    { "label": "YouTube", "href": "https://www.youtube.com/" }
+  ],
+  "currentTerm": {
+    "name": "Spring Term 2027",
+    "starts": "11 January 2027",
+    "ends": "3 April 2027",
+    "enrolmentDeadline": "4 January 2027",
+    "status": "Enrolling now"
+  },
+  "announcement": "Spring 2027 enrolment is open — book a free placement test."
+}

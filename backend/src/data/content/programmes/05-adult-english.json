@@ -1,0 +1,50 @@
+{
+  "slug": "adult-english",
+  "name": "Adult English Programme",
+  "shortName": "Adult English",
+  "stage": "Adult",
+  "ages": "18+",
+  "tagline": "Practical English for work, study and life.",
+  "summary": "Friendly, adult-only classes that build fluency and accuracy for real conversations, career moves and further study.",
+  "description": "Our Adult English Programme is designed around the situations that matter to you: presenting at work, writing a clear email, settling into a new city or preparing for university. Classes are relaxed but purposeful, with a strong focus on speaking and practical feedback. Choose general English or a specialist pathway in Business English, IELTS or Academic Writing.",
+  "highlights": ["Adult-only classes", "Speaking focus", "Specialist pathways"],
+  "lessons": "2 × 90-minute lessons per week",
+  "termLength": "12-week terms, three terms a year",
+  "classSize": "Maximum of 8 learners",
+  "schedule": "Tue & Thu, 19:00–20:30",
+  "fee": 245,
+  "annualFee": 699,
+  "accent": "sky",
+  "levels": [
+    { "name": "Elementary", "ages": "A2", "focus": "Everyday confidence, useful phrases and core grammar" },
+    { "name": "Intermediate", "ages": "B1", "focus": "Longer conversations, clearer writing and listening" },
+    { "name": "Upper-Intermediate", "ages": "B2", "focus": "Fluent discussion, precise vocabulary and argument" },
+    { "name": "Advanced", "ages": "C1+", "focus": "Natural accuracy, style and professional communication" }
+  ],
+  "outcomes": [
+    "Speak more fluently and with greater confidence",
+    "Write clear emails, reports and applications",
+    "Follow fast, natural speech more easily",
+    "Build the vocabulary your work or studies demand",
+    "Prepare for IELTS, university study or a career move",
+    "Use English naturally in social and professional settings"
+  ],
+  "modules": [
+    { "title": "Speak with fluency", "detail": "Structured conversation, role play and discussion with useful language feedback." },
+    { "title": "Write for work and study", "detail": "Email tone, reports, applications and academic paragraphs with individual correction." },
+    { "title": "Listen and respond", "detail": "Authentic audio, accents and speed, plus strategies for catching meaning." },
+    { "title": "Choose your pathway", "detail": "Business English, IELTS preparation or Academic Writing — built into your weekly plan." }
+  ],
+  "assessment": "A friendly placement conversation sets your starting level. Teachers give ongoing spoken and written feedback and a termly progress review. IELTS candidates complete a full mock under exam conditions each term.",
+  "materials": ["Course workbook", "Weekly speaking tasks", "Individual writing feedback", "Termly progress review"],
+  "faqs": [
+    {
+      "question": "I am busy at work. Is there flexibility?",
+      "answer": "The evening timetable is designed for working adults, and we offer one-to-one or small-group online sessions if the group timetable does not fit. Tell us your availability on the enquiry form."
+    },
+    {
+      "question": "Can I join mid-term?",
+      "answer": "Where a group has space, yes. We will assess you first, agree a pro-rata fee and give you a short catch-up plan so you can settle in quickly."
+    }
+  ]
+}

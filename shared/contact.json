@@ -1,0 +1,28 @@
+{
+  "eyebrow": "Say hello",
+  "title": "We would love to hear from you.",
+  "intro": "Whether you are ready to enrol, deciding between programmes or just have a question, a real person will reply within one working day.",
+  "transport": [
+    { "title": "By train", "detail": "Six minutes' walk from Riverside station. Leave by the north exit and follow Kingsway Court." },
+    { "title": "By bus", "detail": "Routes 12, 34 and 78 stop on Riverside Road, two minutes from the door." },
+    { "title": "By car", "detail": "Paid parking is available at the Kingsway Court car park. There is step-free access to the main entrance." }
+  ],
+  "faqs": [
+    {
+      "question": "How quickly will you reply?",
+      "answer": "We aim to respond to every enquiry within one working day. During enrolment week it may take up to two days — thank you for your patience."
+    },
+    {
+      "question": "Can I visit before registering?",
+      "answer": "Yes. Book a free placement test or ask for a tour. We can usually offer a weekday afternoon or Saturday morning visit."
+    },
+    {
+      "question": "Do you offer parking?",
+      "answer": "The Kingsway Court car park is a two-minute walk away and has paid evening and weekend rates. We do not have dedicated on-site parking."
+    },
+    {
+      "question": "Who do I contact about an existing learner?",
+      "answer": "Speak to your child's teacher at pickup, email hello@globalenglishacademy.com, or ask for Hannah Cohen, our Learning Support & Progress Lead."
+    }
+  ]
+}

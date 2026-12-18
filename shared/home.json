@@ -1,0 +1,116 @@
+{
+  "eyebrow": "English for every stage of life",
+  "title": ["Learn English.", "Build confidence.", "Achieve excellence."],
+  "intro": "Warm, ambitious teaching for learners aged 4 to adult. Small groups, expert teachers and a clear path from first words to exam success — in the heart of Riverside.",
+  "primaryCta": { "label": "Explore our courses", "href": "/courses" },
+  "secondaryCta": { "label": "Book a free placement test", "href": "/fees#register" },
+  "trustLine": "Trusted by 1,200+ families since 2012",
+  "examLine": "Preparation for GCSE · Cambridge B2 First · C1 Advanced · IELTS · Trinity GESE",
+  "stats": [
+    { "value": "1,200+", "label": "learners taught since 2012" },
+    { "value": "96%", "label": "exam pass rate in 2026" },
+    { "value": "8", "label": "students in an average class" },
+    { "value": "14", "label": "years of teaching English" }
+  ],
+  "approach": [
+    {
+      "number": "01",
+      "title": "A placement that means something",
+      "detail": "A relaxed 20-minute conversation and short written task place every learner at the right level — no guesswork, no pressure."
+    },
+    {
+      "number": "02",
+      "title": "Small groups, real talk",
+      "detail": "With a maximum of eight learners, everyone speaks in every lesson. Teaching is built around the people in the room."
+    },
+    {
+      "number": "03",
+      "title": "Feedback you can use",
+      "detail": "Teachers name what is working and what to practise next, with practical notes after every term."
+    },
+    {
+      "number": "04",
+      "title": "Progress you can see",
+      "detail": "Clear goals, regular assessment and termly reports mean families always know how far a learner has come."
+    }
+  ],
+  "steps": [
+    {
+      "number": "01",
+      "title": "Book a placement test",
+      "detail": "Tell us a little about the learner. We will invite you in for a free, friendly assessment."
+    },
+    {
+      "number": "02",
+      "title": "Choose the right class",
+      "detail": "We recommend a programme, level and timetable that fit your goals and your week."
+    },
+    {
+      "number": "03",
+      "title": "Start learning",
+      "detail": "Join your first lesson, meet your teacher and receive a personal learning plan."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "My daughter used to whisper in English lessons. Now she volunteers to read aloud in class and has just earned a distinction in her Trinity exam. The change in her confidence is the thing we are most grateful for.",
+      "name": "Nadia Rahman",
+      "role": "Parent of a Year 4 learner",
+      "programme": "Primary English Programme",
+      "initials": "NR"
+    },
+    {
+      "quote": "I needed a 7.0 in IELTS for my master's application. My teacher noticed exactly which two skills were holding me back and built a plan around them. I got a 7.5 — and genuinely enjoyed the classes.",
+      "name": "Tomás Silva",
+      "role": "Adult learner, IELTS preparation",
+      "programme": "Adult English Programme",
+      "initials": "TS"
+    },
+    {
+      "quote": "The feedback is specific and kind. We never get a vague 'doing well' — we get exactly what to practise at home and why. It feels like the teachers know my son as a learner, not just a name on a register.",
+      "name": "Claire Bennett",
+      "role": "Parent of a Year 8 learner",
+      "programme": "Lower Secondary Programme",
+      "initials": "CB"
+    },
+    {
+      "quote": "I joined at 16 worried I had left exam preparation too late. My teacher planned every lesson around my target grade and checked in weekly. I finished with a grade 8 and a place on my first-choice course.",
+      "name": "Yusuf Ali",
+      "role": "GCSE English Language student",
+      "programme": "Secondary & Examination Preparation",
+      "initials": "YA"
+    }
+  ],
+  "highlights": [
+    { "value": "96%", "label": "exam pass rate", "detail": "Across GCSE, Cambridge and IELTS candidates in 2026" },
+    { "value": "42", "label": "distinctions", "detail": "Merit or distinction grades in Trinity GESE" },
+    { "value": "1,200+", "label": "learners", "detail": "Families welcomed since our doors opened in 2012" },
+    { "value": "8", "label": "per class", "detail": "Maximum group size, from Early English to Adult" }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know which programme is right for my child?",
+      "answer": "Start with a free placement test. We will talk with you about your child's experience, then use a short, age-appropriate assessment to recommend a programme and level. There is no obligation to enrol afterwards."
+    },
+    {
+      "question": "Can we try a lesson before registering?",
+      "answer": "Yes. After the placement test, we offer a paid taster lesson in the recommended class so the learner can meet the teacher and settle in. If you enrol within two weeks, the taster fee is credited to your first term."
+    },
+    {
+      "question": "What happens if we miss a lesson?",
+      "answer": "Let us know in advance and we will share the lesson notes and homework. Learners can also join a catch-up workshop in the same term where a suitable group is available. Fees are not refunded for individual missed lessons."
+    },
+    {
+      "question": "Do you offer online classes?",
+      "answer": "Most lessons are in person at our Riverside studios. Selected one-to-one and adult exam preparation sessions can be delivered online. Ask us when you enquire."
+    },
+    {
+      "question": "How large are the classes?",
+      "answer": "Groups are capped at eight learners. Early English classes are capped at six. This keeps lessons conversational and lets teachers give regular individual feedback."
+    },
+    {
+      "question": "Are your teachers qualified?",
+      "answer": "Every teacher holds a recognised teaching qualification such as CELTA, DELTA, PGCE or a relevant education degree, plus an enhanced DBS check. You can read their profiles on the Meet Our Teachers page."
+    }
+  ]
+}

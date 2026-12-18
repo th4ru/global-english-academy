@@ -1,0 +1,49 @@
+{
+  "slug": "primary-english",
+  "name": "Primary English Programme",
+  "shortName": "Primary English",
+  "stage": "Primary",
+  "ages": "7–11 years",
+  "tagline": "Reading widely. Writing clearly. Speaking up.",
+  "summary": "A structured programme that turns early reading into real comprehension and first sentences into confident, well-organised writing.",
+  "description": "Our Primary English Programme strengthens the four skills together: reading for meaning, writing with structure, speaking with clarity and listening with attention. Lessons combine quality texts, purposeful grammar and plenty of discussion, so children learn how English works — and how to use it well.",
+  "highlights": ["Guided reading", "Weekly writing", "Termly reports"],
+  "lessons": "2 × 60-minute lessons per week",
+  "termLength": "12-week terms, three terms a year",
+  "classSize": "Maximum of 8 learners",
+  "schedule": "Mon & Wed, 16:45–17:45",
+  "fee": 175,
+  "annualFee": 499,
+  "accent": "moss",
+  "levels": [
+    { "name": "Primary Explorers", "ages": "7–8", "focus": "Fluency, vocabulary and sentence building" },
+    { "name": "Primary Builders", "ages": "8–10", "focus": "Comprehension, paragraphs and grammar in context" },
+    { "name": "Primary Achievers", "ages": "10–11", "focus": "Extended writing, inference and presentation" }
+  ],
+  "outcomes": [
+    "Read fluently and talk about what they have read",
+    "Find evidence in a text and explain their thinking",
+    "Plan and write clear stories, letters and reports",
+    "Use punctuation and grammar accurately and purposefully",
+    "Present ideas to the class with a clear, steady voice",
+    "Build a wider, more precise vocabulary"
+  ],
+  "modules": [
+    { "title": "Reading for meaning", "detail": "Shared and guided reading of stories, poems and non-fiction, with a focus on inference and evidence." },
+    { "title": "Writing with structure", "detail": "Sentence variety, paragraphs, planning and editing — moving from scaffolds to independent writing." },
+    { "title": "Grammar in context", "detail": "Tense, agreement, punctuation and vocabulary taught through the texts children are reading and writing." },
+    { "title": "Speaking with purpose", "detail": "Discussion, drama, debate and short presentations that build clarity and listening skills." }
+  ],
+  "assessment": "A short reading age and writing assessment in the first two weeks sets a baseline. Teachers then track progress through classwork and a termly assessment, with a written report and parent conversation each term.",
+  "materials": ["Term reader and workbook", "Writing journal", "Online practice suggestions", "Termly progress report"],
+  "faqs": [
+    {
+      "question": "Is this suitable for children who are already confident readers?",
+      "answer": "Yes. Placement is by level, not just age. Confident readers join Primary Achievers or a suitable Lower Secondary group, where the focus shifts to inference, extended writing and presentation."
+    },
+    {
+      "question": "Do you follow the National Curriculum?",
+      "answer": "Our planning draws on the National Curriculum aims for English, but lessons are designed around our own texts and sequence. We complement school learning rather than repeat it."
+    }
+  ]
+}

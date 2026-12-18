@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Amara Okafor",
+    "role": "Founder & Academic Director",
+    "initials": "AO",
+    "accent": "spruce",
+    "qualifications": "BA English, CELTA, DELTA",
+    "experience": "15 years teaching",
+    "focus": ["Academic writing", "C1 Advanced", "Teacher development"],
+    "languages": ["English", "Yoruba"],
+    "quote": "Confidence is not a personality trait. It is what happens when a learner has been given the right next step, often enough.",
+    "availability": "Mon, Wed, Thu"
+  },
+  {
+    "name": "James Holloway",
+    "role": "Examination Preparation Lead",
+    "initials": "JH",
+    "accent": "clay",
+    "qualifications": "BA English Literature, CELTA, DELTA",
+    "experience": "14 years teaching",
+    "focus": ["GCSE English Language", "Cambridge B2 First", "IELTS"],
+    "languages": ["English", "French"],
+    "quote": "Exams are not a mystery. They are a set of skills we can practise, name and improve — one paper at a time.",
+    "availability": "Mon, Wed, Sat"
+  },
+  {
+    "name": "Priya Raman",
+    "role": "Early Years Lead",
+    "initials": "PR",
+    "accent": "gold",
+    "qualifications": "BA Early Childhood Studies, CELTA, Phonics trained",
+    "experience": "9 years teaching",
+    "focus": ["Phonics", "Early literacy", "Learning through play"],
+    "languages": ["English", "Tamil", "Hindi"],
+    "quote": "The best early English lesson feels like play to the child and looks like careful planning to the teacher.",
+    "availability": "Mon, Wed, Fri"
+  },
+  {
+    "name": "Daniel Whitmore",
+    "role": "Primary Programme Lead",
+    "initials": "DW",
+    "accent": "moss",
+    "qualifications": "BA Hons English, PGCE, TEFL",
+    "experience": "11 years teaching",
+    "focus": ["Guided reading", "Creative writing", "Grammar in context"],
+    "languages": ["English"],
+    "quote": "When a child discovers they can make a reader laugh or think, writing stops being homework and becomes power.",
+    "availability": "Mon, Wed, Sat"
+  },
+  {
+    "name": "Sofia Marchetti",
+    "role": "Adult & Business English Teacher",
+    "initials": "SM",
+    "accent": "sky",
+    "qualifications": "MA Applied Linguistics, CELTA",
+    "experience": "12 years teaching",
+    "focus": ["Business English", "Fluency", "Presentation skills"],
+    "languages": ["English", "Italian", "Spanish"],
+    "quote": "Adults bring a lifetime of experience to the classroom. My job is to give them the language to express it precisely.",
+    "availability": "Tue, Thu, Sat"
+  },
+  {
+    "name": "Mei-Ling Chen",
+    "role": "Young Learners Teacher",
+    "initials": "MC",
+    "accent": "plum",
+    "qualifications": "BEd Primary Education, TEFL",
+    "experience": "8 years teaching",
+    "focus": ["Reading fluency", "Young learners", "Speaking confidence"],
+    "languages": ["English", "Mandarin"],
+    "quote": "Every learner speaks in every lesson. Sometimes we start with one word, and by the end of term it is a whole story.",
+    "availability": "Tue, Thu, Sat"
+  },
+  {
+    "name": "Lucas Ferreira",
+    "role": "Lower Secondary Teacher",
+    "initials": "LF",
+    "accent": "clay",
+    "qualifications": "MA English Literature, PGCE",
+    "experience": "7 years teaching",
+    "focus": ["Literary analysis", "Essay craft", "Discussion"],
+    "languages": ["English", "Portuguese"],
+    "quote": "A good essay is a good conversation written down. We practise having something worth saying before we worry about the semicolon.",
+    "availability": "Mon, Wed, Thu"
+  },
+  {
+    "name": "Hannah Cohen",
+    "role": "Learning Support & Progress Lead",
+    "initials": "HC",
+    "accent": "gold",
+    "qualifications": "BSc Psychology, Level 5 SEN training",
+    "experience": "10 years in education",
+    "focus": ["Learning support", "Progress tracking", "Access arrangements"],
+    "languages": ["English", "British Sign Language"],
+    "quote": "Progress is rarely a straight line. Our job is to notice the small shifts and make sure every learner knows they are moving forward.",
+    "availability": "Tue, Thu, Fri"
+  }
+]

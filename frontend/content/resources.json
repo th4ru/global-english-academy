@@ -1,0 +1,277 @@
+{
+  "intro": "Free guides, practice ideas and carefully chosen links to help learning continue between lessons. Everything here is designed to be useful at home — not another thing to feel behind on.",
+  "guides": [
+    {
+      "slug": "30-day-study-planner",
+      "title": "The 30-Day English Habit Planner",
+      "category": "Study skills",
+      "audience": "All learners",
+      "readTime": "6 min read",
+      "summary": "A realistic four-week plan that builds a daily English habit in 20 minutes — without turning your kitchen table into a second classroom.",
+      "accent": "gold",
+      "sections": [
+        {
+          "heading": "Why little and often wins",
+          "body": "Language learning is a memory game played over time. Twenty focused minutes a day beats a two-hour cramming session once a week because you meet the same words and patterns repeatedly, in different contexts. The goal of this planner is not to do more; it is to make starting easy.",
+          "bullets": [
+            "Choose a fixed 20-minute slot and protect it",
+            "Keep the materials in one visible place",
+            "Miss a day? Start again the next day, not next week",
+            "Tick off each day — visible progress is motivating"
+          ]
+        },
+        {
+          "heading": "How to use the daily 20 minutes",
+          "body": "Each day has a different focus so practice stays interesting. You do not need special software: a notebook, a phone for audio and something worth reading are enough.",
+          "bullets": [
+            "5 minutes: review yesterday's words or notes",
+            "10 minutes: the day's main task — read, listen, write or speak",
+            "5 minutes: say aloud what you learned, then write one sentence about it"
+          ]
+        },
+        {
+          "heading": "A note for parents",
+          "body": "For children under 10, the 20 minutes can be shared. Let them choose the story, take turns reading and ask one curious question afterwards. The aim is warmth and routine, not correction. If your child is tired, do five minutes of something enjoyable and count it as a win."
+        }
+      ],
+      "weeks": [
+        {
+          "label": "Week 1",
+          "title": "Make it easy",
+          "tasks": [
+            "Day 1–2: Choose your time, place and one goal for the month",
+            "Day 3–4: Read or listen to something you genuinely enjoy for 10 minutes",
+            "Day 5: Write five new words in a notebook with a sentence for each",
+            "Day 6: Say the sentences aloud — record yourself if you dare",
+            "Day 7: Review the week and plan one small reward"
+          ]
+        },
+        {
+          "label": "Week 2",
+          "title": "Add speak and write",
+          "tasks": [
+            "Day 8–9: Describe your day aloud for two minutes, then write three sentences",
+            "Day 10: Read a short article and underline three useful phrases",
+            "Day 11: Use each phrase in a new sentence about your own life",
+            "Day 12: Listen to a podcast or video and summarise it in three sentences",
+            "Day 13–14: Repeat your favourite task and review your notebook"
+          ]
+        },
+        {
+          "label": "Week 3",
+          "title": "Make it social",
+          "tasks": [
+            "Day 15: Tell someone at home one thing you learned",
+            "Day 16–17: Read a dialogue aloud, taking both parts",
+            "Day 18: Write a short message or email in English",
+            "Day 19: Listen for five words or phrases you have studied",
+            "Day 20–21: Review and choose the task you liked best"
+          ]
+        },
+        {
+          "label": "Week 4",
+          "title": "Show what you know",
+          "tasks": [
+            "Day 22–23: Plan a two-minute talk about something you love",
+            "Day 24: Practise it aloud twice, changing one thing each time",
+            "Day 25: Write a short paragraph using five phrases from the month",
+            "Day 26: Record your talk or read your paragraph to someone",
+            "Day 27–30: Celebrate, review your progress and set next month's goal"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vocabulary-notebook",
+      "title": "Make Words Stick: A Better Vocabulary Notebook",
+      "category": "Vocabulary",
+      "audience": "Ages 10+ and adults",
+      "readTime": "5 min read",
+      "summary": "Stop copying lists. Learn how to record words with meaning, sound and a personal sentence so they stay in memory.",
+      "accent": "moss",
+      "sections": [
+        {
+          "heading": "The trouble with word lists",
+          "body": "A list of translations feels productive but is surprisingly weak for memory. Your brain needs context, sound, emotion and a reason to use the word. A good notebook entry gives it all four.",
+          "bullets": [
+            "Write the word in a phrase, not alone",
+            "Note the word family: decide, decision, decisive",
+            "Add pronunciation and stress — say it aloud three times",
+            "Write one true sentence about your own life"
+          ]
+        },
+        {
+          "heading": "The five-column entry",
+          "body": "Turn each page into five columns: word or phrase, meaning in your own words, an example from real life, a pronunciation note, and a tiny picture or symbol. The picture can be terrible — it only has to mean something to you.",
+          "bullets": [
+            "Word: hardly ever",
+            "Meaning: almost never",
+            "Example: I hardly ever watch TV on weekdays.",
+            "Sound: HARD-lee EV-er (stress on HARD and EV)",
+            "Picture: a TV with a big red cross through it"
+          ]
+        },
+        {
+          "heading": "Review that actually works",
+          "body": "Look back at five old entries at the start of each study session. Cover the meaning and test yourself. If you remember it, move it to a 'known' page; if not, use it in a new sentence today. Spaced review is more effective than rereading the whole notebook."
+        },
+        {
+          "heading": "Five words worth stealing",
+          "body": "Start with words you will actually use this week: however, actually, seem, manage to and look forward to. Each one is flexible, common and instantly makes speech sound more natural."
+        }
+      ]
+    },
+    {
+      "slug": "exam-day-checklist",
+      "title": "The Exam Day Checklist",
+      "category": "Exams",
+      "audience": "GCSE, Cambridge & IELTS candidates",
+      "readTime": "4 min read",
+      "summary": "A calm, practical plan for the 48 hours before an English exam — plus what to do in the first five minutes of the paper.",
+      "accent": "clay",
+      "sections": [
+        {
+          "heading": "The day before",
+          "body": "Your brain needs rest more than it needs one more past paper. Do one short, familiar task, check your equipment and stop by early evening.",
+          "bullets": [
+            "Check the time, location and entry requirements",
+            "Pack: ID, pens, pencils, water, confirmation letter",
+            "Read your three best pieces of writing as a confidence reminder",
+            "No new material after 7pm — sleep is part of preparation"
+          ]
+        },
+        {
+          "heading": "The first five minutes",
+          "body": "Read the whole paper before you start writing. Mark the question you will answer first. Then write the timing plan in the margin: for a 1 hour 45 minute paper, that might be 10 minutes planning, 45 minutes writing, 10 minutes checking and the rest for the second task.",
+          "bullets": [
+            "Breathe out longer than you breathe in — four times",
+            "Read every instruction, especially the number of marks",
+            "Start with the question you feel strongest on",
+            "If you get stuck, move on and return with fresh eyes"
+          ]
+        },
+        {
+          "heading": "If panic arrives",
+          "body": "Put the pen down for 30 seconds. Name five things you can see, then four you can hear. This is a simple grounding exercise; it gives your thinking brain a moment to catch up. Then read the question aloud in your head and underline the key words. Start with the easiest sentence you can write."
+        },
+        {
+          "heading": "Afterwards",
+          "body": "Do not compare answers in the car park. The paper is finished and comparison rarely changes anything except your mood. Write down one thing you did well and one thing to practise next time, then close the book."
+        }
+      ]
+    },
+    {
+      "slug": "family-reading-guide",
+      "title": "Reading Together: A Family Guide",
+      "category": "For parents",
+      "audience": "Parents of ages 4–11",
+      "readTime": "5 min read",
+      "summary": "Simple ways to make shared reading a pleasure rather than a test — even when your own English feels uncertain.",
+      "accent": "sky",
+      "sections": [
+        {
+          "heading": "Ten minutes is enough",
+          "body": "A short, warm reading routine beats a long, tense one. Choose a regular moment — after dinner, before bed — and let your child pick from a small shelf of options. Reading the same book repeatedly is not a failure; repetition builds fluency and confidence.",
+          "bullets": [
+            "Let your child hold the book and turn the pages",
+            "Read the title and look at the pictures before you start",
+            "Stop if interest fades — try again tomorrow",
+            "Praise effort and ideas, not just correct words"
+          ]
+        },
+        {
+          "heading": "When your child gets stuck",
+          "body": "Wait five seconds before helping. If they still need support, give the first sound or read the word together. Then go back to the start of the sentence so they hear it flow. The goal is meaning, not perfect pronunciation.",
+          "bullets": [
+            "Ask: 'What would make sense here?'",
+            "Use the picture as a clue",
+            "Say the word together and keep moving",
+            "Avoid interrupting every small error"
+          ]
+        },
+        {
+          "heading": "Talk about the story",
+          "body": "Comprehension grows through conversation. Ask one question before reading, one during and one after. Favour open questions such as 'Why do you think she did that?' over quizzing vocabulary.",
+          "bullets": [
+            "Before: 'What do you think this book is about?'",
+            "During: 'How do you think he feels now?'",
+            "After: 'What would you have done?'",
+            "Link it to their life: 'This reminds me of when we…'"
+          ]
+        },
+        {
+          "heading": "If English is not your first language",
+          "body": "You do not need to be a fluent reader to support one. Use the pictures, read slowly, listen to an audiobook together or ask an older sibling to join. Showing that reading is valued matters more than perfect pronunciation. Our teachers are always happy to suggest books at the right level."
+        }
+      ]
+    }
+  ],
+  "links": [
+    { "title": "BBC Learning English", "href": "https://www.bbc.co.uk/learningenglish", "description": "Free lessons, audio and video for adult learners, from beginner to advanced.", "tag": "Listening & grammar" },
+    { "title": "Cambridge Dictionary", "href": "https://dictionary.cambridge.org", "description": "Clear definitions, example sentences and audio in British and American English.", "tag": "Vocabulary" },
+    { "title": "British Council LearnEnglish", "href": "https://learnenglish.britishcouncil.org", "description": "Structured skills practice with levels, videos and interactive exercises.", "tag": "All skills" },
+    { "title": "TED-Ed", "href": "https://ed.ted.com", "description": "Short animated lessons on big questions — excellent listening practice with subtitles.", "tag": "Listening" },
+    { "title": "BBC 6 Minute English", "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english", "description": "A six-minute conversation and vocabulary focus for intermediate learners and above.", "tag": "Listening" },
+    { "title": "Quizlet", "href": "https://quizlet.com", "description": "Make digital flashcards and test yourself on the words from your notebook.", "tag": "Vocabulary" }
+  ],
+  "quiz": {
+    "title": "Quick level check",
+    "description": "Eight questions, no timer, no pressure. Choose the best answer for each sentence and get an indicative level at the end. This is a starting point, not a formal assessment.",
+    "questions": [
+      {
+        "prompt": "She ___ to work by bus every day.",
+        "options": ["go", "goes", "going", "gone"],
+        "answer": 1,
+        "explanation": "Use the present simple with -s for he, she and it: she goes."
+      },
+      {
+        "prompt": "I have lived in this city ___ 2019.",
+        "options": ["for", "since", "from", "at"],
+        "answer": 1,
+        "explanation": "Use since with a starting point in time; for is used with a length of time."
+      },
+      {
+        "prompt": "If I ___ more time, I would travel more.",
+        "options": ["have", "had", "will have", "having"],
+        "answer": 1,
+        "explanation": "This is the second conditional: if + past simple, would + infinitive."
+      },
+      {
+        "prompt": "The report ___ by the manager yesterday.",
+        "options": ["wrote", "was written", "has written", "writing"],
+        "answer": 1,
+        "explanation": "The passive past simple is was/were + past participle: was written."
+      },
+      {
+        "prompt": "He is looking forward to ___ you next week.",
+        "options": ["meet", "meeting", "met", "meets"],
+        "answer": 1,
+        "explanation": "Look forward to is followed by a noun or -ing form: looking forward to meeting."
+      },
+      {
+        "prompt": "Despite ___ hard, she did not pass the exam.",
+        "options": ["study", "studied", "studying", "studies"],
+        "answer": 2,
+        "explanation": "Despite is a preposition, so it is followed by a noun or -ing form: despite studying."
+      },
+      {
+        "prompt": "It is the best film I ___ ever seen.",
+        "options": ["ever", "have ever", "had ever", "ever have"],
+        "answer": 1,
+        "explanation": "Present perfect with ever: it is the best film I have ever seen."
+      },
+      {
+        "prompt": "By next June, she ___ her degree.",
+        "options": ["will finish", "will have finished", "finishes", "finished"],
+        "answer": 1,
+        "explanation": "Use the future perfect for something completed before a future time: will have finished."
+      }
+    ],
+    "bands": [
+      { "min": 0, "max": 2, "label": "Elementary — A1/A2", "advice": "A great place to start. Our Adult Elementary or Early English programme will build your foundations." },
+      { "min": 3, "max": 4, "label": "Intermediate — B1", "advice": "You have a solid base. Our Adult Intermediate or Lower Secondary programme will stretch your fluency." },
+      { "min": 5, "max": 6, "label": "Upper-intermediate — B2", "advice": "You are ready for more nuanced work. Consider Cambridge B2 First preparation or our Upper-Intermediate adult class." },
+      { "min": 7, "max": 8, "label": "Advanced — C1+", "advice": "Strong work. C1 Advanced preparation or our Academic Writing pathway would suit you well." }
+    ]
+  }
+}

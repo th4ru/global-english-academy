@@ -1,0 +1,66 @@
+{
+  "currency": "GBP",
+  "currencySymbol": "£",
+  "registrationFee": 30,
+  "perTermNote": "One term is 12 teaching weeks. Group classes include 24 lessons, except Early English (24 × 45 minutes).",
+  "plans": [
+    {
+      "name": "Pay per term",
+      "detail": "The standard option. Pay before the first lesson of each term.",
+      "saving": "No commitment beyond one term"
+    },
+    {
+      "name": "Pay for the year",
+      "detail": "Pay for all three terms at the start of the academic year.",
+      "saving": "Save 5%"
+    },
+    {
+      "name": "Monthly instalments",
+      "detail": "Spread each term's fee over three equal monthly payments by direct debit.",
+      "saving": "No extra charge"
+    }
+  ],
+  "included": [
+    "All teaching and course materials",
+    "A personal learning plan at the start of term",
+    "Termly written progress report",
+    "One parent–teacher conversation per term",
+    "End-of-term certificate",
+    "Access to catch-up workshops",
+    "Online practice recommendations"
+  ],
+  "notIncluded": [
+    "External examination entry fees",
+    "One-to-one tuition (available from £42 per hour)",
+    "Taster lessons (credited against the first term if you enrol)"
+  ],
+  "discounts": [
+    { "title": "Sibling discount", "detail": "10% off group fees for each additional sibling enrolled in the same term." },
+    { "title": "Early-bird discount", "detail": "5% off when a full term is paid more than 14 days before the first lesson." },
+    { "title": "Returning family", "detail": "The £30 registration fee is waived for learners returning within 12 months." },
+    { "title": "Scholarship places", "detail": "Two full scholarship places per academic year for local state-school pupils. Applications close 31 May." }
+  ],
+  "policies": [
+    {
+      "title": "Cancellations and refunds",
+      "detail": "Cancel up to 14 days before the term start for a full refund less the registration fee. After that, we refund unused full weeks on a pro-rata basis, less an administration charge of £25."
+    },
+    {
+      "title": "Missed lessons",
+      "detail": "Notify us in advance and we will send lesson notes. Learners may attend a catch-up workshop during the same term where space allows. Individual missed lessons are not refunded."
+    },
+    {
+      "title": "Changing class",
+      "detail": "If a level or timetable is not right, talk to us within the first two weeks and we will move the learner at no extra cost, subject to availability."
+    },
+    {
+      "title": "Payment",
+      "detail": "Fees are payable before the first lesson by bank transfer or card. Places are held for seven days after a registration is confirmed."
+    },
+    {
+      "title": "Safeguarding",
+      "detail": "All teachers hold enhanced DBS checks. Our designated safeguarding lead is Hannah Cohen. A full policy is available on request."
+    }
+  ],
+  "scholarshipNote": "We believe cost should not decide who gets to learn. Our scholarship programme covers full group fees, materials and exam preparation for two local pupils each year. Email admissions@globalenglishacademy.com for an application pack."
+}

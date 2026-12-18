@@ -1,0 +1,58 @@
+{
+  "eyebrow": "Our story",
+  "title": "A small academy with a global outlook.",
+  "intro": "Global English Academy began with one classroom, six learners and a simple idea: that the right teaching can change what a person believes about themselves.",
+  "story": [
+    "We opened our doors in 2012 on a quiet street in Riverside. Founder Amara Okafor had spent a decade teaching English in schools and language centres, and kept meeting the same problem: learners who knew the grammar but still felt unable to speak. She wanted to build a place where confidence was treated as a skill to teach, not a personality trait you either had or did not.",
+    "Fourteen years later, we have welcomed more than 1,200 learners aged four to adult. Some came for their first words in English. Others came for a GCSE grade, an IELTS band or the courage to present at work. The classrooms have grown, but the teaching principle has not: keep groups small, make the next step clear and give feedback that is honest and kind.",
+    "Today the academy is a five-studio learning house in the heart of Riverside, with a team of eight teachers and a community of families who keep coming back. We are still independent, still ambitious and still convinced that English is not just a subject — it is a way of belonging in the world."
+  ],
+  "mission": "To help every learner use English with clarity, curiosity and confidence — and to make that progress visible along the way.",
+  "values": [
+    {
+      "title": "Confidence first",
+      "detail": "We plan speaking opportunities into every lesson. A learner who feels safe to make a mistake learns faster than one who is afraid to open their mouth."
+    },
+    {
+      "title": "Clear progress",
+      "detail": "No vague praise. We set a baseline, share a target and tell you exactly what to practise next."
+    },
+    {
+      "title": "Warm challenge",
+      "detail": "High expectations, delivered with encouragement. We stretch learners without making them feel small."
+    },
+    {
+      "title": "Global outlook",
+      "detail": "English belongs to everyone who uses it. We explore accents, cultures and stories from around the world."
+    }
+  ],
+  "founderQuote": {
+    "quote": "What I wanted to build was not a finishing school for perfect accents. It was a place where a quiet learner could discover that their ideas were worth hearing.",
+    "name": "Amara Okafor",
+    "role": "Founder & Academic Director"
+  },
+  "timeline": [
+    { "year": "2012", "title": "Doors open", "detail": "One studio, six learners and a first Primary English class on Saturday mornings." },
+    { "year": "2016", "title": "A growing team", "detail": "Three teachers, a second classroom and our first Cambridge exam preparation group." },
+    { "year": "2019", "title": "Riverside Learning House", "detail": "We move into our current home: five studios, a study corner and a parent lounge." },
+    { "year": "2022", "title": "Ten years", "detail": "Over 600 learners taught. The Young Writers' Anthology is published for the first time." },
+    { "year": "2025", "title": "Scholarships expand", "detail": "Our scholarship fund reaches eight full places for local state-school pupils." },
+    { "year": "2026", "title": "A record year", "detail": "96% exam pass rate, 42 merit or distinction grades and our largest summer cohort yet." }
+  ],
+  "facilities": [
+    "Five bright, well-equipped studios",
+    "A quiet study corner for older learners",
+    "A parent waiting lounge with Wi-Fi",
+    "A small library of graded readers",
+    "Accessible ground-floor entrance",
+    "Six minutes' walk from Riverside station"
+  ],
+  "commitments": [
+    "Small groups, capped at eight (six in Early English)",
+    "Qualified teachers with enhanced DBS checks",
+    "Written progress reports every term",
+    "A named contact for every family",
+    "A fair refund policy, published in full",
+    "Two full scholarship places each academic year"
+  ]
+}

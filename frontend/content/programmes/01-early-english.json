@@ -1,0 +1,48 @@
+{
+  "slug": "early-english",
+  "name": "Early English Programme",
+  "shortName": "Early English",
+  "stage": "Early years",
+  "ages": "4–7 years",
+  "tagline": "First words, big confidence.",
+  "summary": "A playful, phonics-led start where stories, songs and movement turn English into something children look forward to.",
+  "description": "Our Early English Programme builds the foundations of listening, speaking, early reading and writing through guided play. Familiar routines, gentle challenge and plenty of encouragement help children take their first confident steps in English — whether it is their first or an additional language.",
+  "highlights": ["Phonics-led", "Guided play", "Termly parent updates"],
+  "lessons": "2 × 45-minute lessons per week",
+  "termLength": "12-week terms, three terms a year",
+  "classSize": "Maximum of 6 learners",
+  "schedule": "Mon & Wed, 16:00–16:45",
+  "fee": 150,
+  "annualFee": 428,
+  "accent": "gold",
+  "levels": [
+    { "name": "Little Explorers", "ages": "4–5", "focus": "Sounds, songs and simple instructions" },
+    { "name": "Early Readers", "ages": "5–6", "focus": "Phonics, first words and picture stories" },
+    { "name": "Young Speakers", "ages": "6–7", "focus": "Short sentences, reading aloud and show-and-tell" }
+  ],
+  "outcomes": [
+    "Recognise and use English sounds, letters and simple words",
+    "Follow everyday instructions and join short conversations",
+    "Read familiar picture books with growing independence",
+    "Write simple words, labels and sentences",
+    "Speak in front of a small, friendly group with confidence"
+  ],
+  "modules": [
+    { "title": "Sounds and listening", "detail": "Phonics games, rhythm, rhyme and listening routines that make English sounds feel familiar." },
+    { "title": "Words and picture books", "detail": "High-frequency vocabulary brought to life through stories, puppets, sorting games and art." },
+    { "title": "Speaking and storytelling", "detail": "Short dialogues, role play and show-and-tell build the courage to use new language aloud." },
+    { "title": "Early writing and celebration", "detail": "Fine-motor practice, labels, captions and a mini project shared with families at the end of term." }
+  ],
+  "assessment": "Teachers observe listening, speaking, reading and writing throughout the term. You receive a short written update and an invitation to a parent conversation at the end of each term.",
+  "materials": ["Phonics and story booklet", "Home practice cards", "End-of-term progress note"],
+  "faqs": [
+    {
+      "question": "Does my child need to read before joining?",
+      "answer": "No. Little Explorers is designed for children who are just beginning to recognise letters and sounds. Early Readers and Young Speakers build on that foundation at a comfortable pace."
+    },
+    {
+      "question": "Can parents stay for the first lesson?",
+      "answer": "For the first lesson, parents are welcome to settle their child in the waiting lounge. After that, children usually focus best when they come into class independently — teachers will call you if your child needs you."
+    }
+  ]
+}

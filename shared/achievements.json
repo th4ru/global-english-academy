@@ -1,0 +1,81 @@
+{
+  "intro": "Results matter — but so does the story behind them. These are the outcomes our learners worked for in 2026, and a few of the moments we are proudest of.",
+  "stats": [
+    { "value": "96%", "label": "overall exam pass rate", "detail": "Across 74 GCSE, Cambridge and IELTS candidates" },
+    { "value": "83%", "label": "GCSE grades 9–7", "detail": "24 of 29 English Language candidates" },
+    { "value": "42", "label": "merit or distinction grades", "detail": "Trinity GESE Grades 4–8" },
+    { "value": "18", "label": "university offers", "detail": "Including five Russell Group places" }
+  ],
+  "results": [
+    { "exam": "GCSE English Language", "metric": "Grades 9–7", "value": "83%", "detail": "24 of 29 candidates", "board": "AQA & Edexcel" },
+    { "exam": "GCSE English Language", "metric": "Grades 9–5", "value": "100%", "detail": "29 of 29 candidates", "board": "AQA & Edexcel" },
+    { "exam": "Cambridge B2 First", "metric": "Pass rate", "value": "97%", "detail": "24 of 25 candidates", "board": "Cambridge English" },
+    { "exam": "Cambridge C1 Advanced", "metric": "Pass rate", "value": "94%", "detail": "15 of 16 candidates", "board": "Cambridge English" },
+    { "exam": "IELTS Academic", "metric": "Average band", "value": "7.0", "detail": "Highest band 8.5 · all above 6.0", "board": "IELTS" },
+    { "exam": "Trinity GESE", "metric": "Merit or distinction", "value": "88%", "detail": "Grades 4–8 · 42 of 48 candidates", "board": "Trinity College London" }
+  ],
+  "stories": [
+    {
+      "name": "Aisha Rahman",
+      "programme": "Secondary & Examination Preparation",
+      "result": "GCSE English Language — Grade 9",
+      "quote": "I came in convinced I was bad at English. My teacher found the one thing I was actually good at — arguing — and taught me to write it down. I left with a 9 and a place on the sixth form course I wanted.",
+      "initials": "AR",
+      "accent": "clay"
+    },
+    {
+      "name": "Tomás Silva",
+      "programme": "Adult English Programme",
+      "result": "IELTS Academic — Band 7.5",
+      "quote": "The mock exams were brutal in the best way. By the real test, nothing felt new. I am now studying my master's in Manchester — something I had put off for five years.",
+      "initials": "TS",
+      "accent": "sky"
+    },
+    {
+      "name": "Maya Patel",
+      "programme": "Primary English Programme",
+      "result": "Trinity GESE Grade 5 — Distinction",
+      "quote": "Maya used to hide behind me at parents' evening. Last month she stood up and read her own story to the whole class. That is worth more to us than any certificate.",
+      "initials": "MP",
+      "accent": "moss",
+      "isParent": true
+    }
+  ],
+  "wall": [
+    { "name": "Yusuf A.", "achievement": "GCSE English Language · Grade 8" },
+    { "name": "Elena K.", "achievement": "Cambridge C1 Advanced · Pass with Merit" },
+    { "name": "Noah B.", "achievement": "GCSE English Language · Grade 9" },
+    { "name": "Fatima S.", "achievement": "IELTS Academic · Band 8.0" },
+    { "name": "Leo M.", "achievement": "Trinity GESE Grade 6 · Distinction" },
+    { "name": "Grace O.", "achievement": "Cambridge B2 First · Pass with Distinction" },
+    { "name": "Arjun D.", "achievement": "GCSE English Language · Grade 8" },
+    { "name": "Sofia L.", "achievement": "Trinity GESE Grade 4 · Distinction" },
+    { "name": "Ben T.", "achievement": "Cambridge C1 Advanced · Pass" },
+    { "name": "Lina H.", "achievement": "IELTS Academic · Band 7.5" },
+    { "name": "Omar R.", "achievement": "GCSE English Language · Grade 7" },
+    { "name": "Chloe W.", "achievement": "Trinity GESE Grade 5 · Merit" }
+  ],
+  "highlights": [
+    {
+      "date": "March 2026",
+      "title": "Riverside Public Speaking Evening",
+      "detail": "Thirty-two learners, from age 6 to 61, delivered speeches to a full room at the Riverside Community Hall. Every single one finished to applause."
+    },
+    {
+      "date": "May 2026",
+      "title": "Young Writers' Anthology",
+      "detail": "Forty-one primary and lower-secondary learners published original stories and poems in our fourth annual anthology, printed and launched at the academy."
+    },
+    {
+      "date": "July 2026",
+      "title": "Results day",
+      "detail": "100% of GCSE candidates achieved grade 5 or above, with 83% achieving 7–9. Our biggest cohort yet."
+    },
+    {
+      "date": "November 2026",
+      "title": "Scholarship cohort",
+      "detail": "Two new scholarship learners joined the academy, bringing the total supported since 2023 to eight full places."
+    }
+  ],
+  "note": "Figures are based on candidates who completed the full preparation course with us and sat the examination in the 2025–26 academic year. Results are monitored internally; individual outcomes vary. Examination entry is made through approved external exam centres."
+}

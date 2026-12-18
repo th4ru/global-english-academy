@@ -1,0 +1,25 @@
+{
+  "name": "global-english-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Global English Academy — website and admissions API",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "predev": "npm run sync",
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "prebuild": "npm run sync",
+    "build": "npm run build -w frontend",
+    "prestart": "npm run sync",
+    "start": "concurrently -k -n api,web -c green,cyan \"npm run start -w backend\" \"npm run start -w frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "lower-secondary",
+  "name": "Lower Secondary Programme",
+  "shortName": "Lower Secondary",
+  "stage": "Lower secondary",
+  "ages": "11–14 years",
+  "tagline": "The bridge to confident academic English.",
+  "summary": "For Years 7–9: stronger comprehension, sharper essays and the speaking skills to hold your own in any classroom.",
+  "description": "Lower secondary is where everyday English becomes academic English. Our programme helps students read longer texts with confidence, organise ideas into coherent paragraphs and discuss complex topics with precision. It is an ideal foundation for GCSE, IGCSE and Cambridge exam pathways.",
+  "highlights": ["Academic writing", "Close reading", "Discussion-led"],
+  "lessons": "2 × 75-minute lessons per week",
+  "termLength": "12-week terms, three terms a year",
+  "classSize": "Maximum of 8 learners",
+  "schedule": "Mon & Wed, 17:00–18:15",
+  "fee": 195,
+  "annualFee": 556,
+  "accent": "clay",
+  "levels": [
+    { "name": "Foundations", "ages": "11–12", "focus": "Fluency, paragraphing and text response" },
+    { "name": "Developing", "ages": "12–13", "focus": "Analysis, essay structure and grammar control" },
+    { "name": "Secure", "ages": "13–14", "focus": "Extended response, register and exam readiness" }
+  ],
+  "outcomes": [
+    "Read and annotate fiction and non-fiction with purpose",
+    "Build a clear, well-supported argument in writing",
+    "Analyse language, structure and audience effects",
+    "Use a range of sentence structures with control",
+    "Speak with confidence in discussion and presentations",
+    "Take useful notes and revise independently"
+  ],
+  "modules": [
+    { "title": "Reading for meaning", "detail": "Close reading, inference and comparison across fiction, journalism and literary non-fiction." },
+    { "title": "Writing with structure", "detail": "Thesis, evidence, explanation and link — building essays that say something clearly." },
+    { "title": "Grammar in context", "detail": "Complex sentences, punctuation for effect, cohesion and academic register." },
+    { "title": "Speaking with purpose", "detail": "Structured discussion, presentations and respectful disagreement." }
+  ],
+  "assessment": "Students complete a baseline writing task, two progress assessments and an end-of-term exam-style task. Reports include a current working level, next steps and a target for the following term.",
+  "materials": ["Anthology and writing guide", "Vocabulary log", "Termly report and target sheet"],
+  "faqs": [
+    {
+      "question": "How is this different from school English?",
+      "answer": "We work in smaller groups and can respond to each learner's gaps immediately. Lessons often go deeper than a busy classroom allows, with more time to discuss, edit and refine written work."
+    },
+    {
+      "question": "Does it prepare students for GCSE?",
+      "answer": "It builds the reading, writing and analytical habits that GCSE demands. Students usually move into our Secondary & Examination Preparation programme in Year 10 or 11."
+    }
+  ]
+}

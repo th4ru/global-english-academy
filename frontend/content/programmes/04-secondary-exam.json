@@ -1,0 +1,50 @@
+{
+  "slug": "secondary-exam",
+  "name": "Secondary & Examination Preparation",
+  "shortName": "Secondary & Exams",
+  "stage": "Secondary",
+  "ages": "14–18 years",
+  "tagline": "Targeted preparation for the results that open doors.",
+  "summary": "Focused, small-group teaching for GCSE and IGCSE English Language, Cambridge B2 First and C1 Advanced — with exam technique built into every lesson.",
+  "description": "This programme is for students who want more than general English. We start with a diagnostic, agree a target grade or exam outcome, then teach the specific reading, writing, speaking and exam skills needed to get there. Every student follows an individual plan, with regular mock practice and detailed feedback.",
+  "highlights": ["Exam technique", "Mock exams", "Individual targets"],
+  "lessons": "2 × 90-minute lessons per week",
+  "termLength": "12-week terms, three terms a year",
+  "classSize": "Maximum of 8 learners",
+  "schedule": "Mon & Wed, 18:15–19:45",
+  "fee": 230,
+  "annualFee": 656,
+  "accent": "spruce",
+  "levels": [
+    { "name": "GCSE English Language", "ages": "14–16", "focus": "Paper 1 and Paper 2 skills, timing and exam strategy" },
+    { "name": "Cambridge B2 First", "ages": "15–18", "focus": "Reading, Use of English, Writing, Listening and Speaking" },
+    { "name": "Cambridge C1 Advanced", "ages": "16–18", "focus": "Advanced accuracy, range and exam performance" },
+    { "name": "IELTS Foundation", "ages": "16–18", "focus": "Band 6.0–6.5 foundations for university pathways" }
+  ],
+  "outcomes": [
+    "Understand exactly what each exam paper rewards",
+    "Plan and write high-scoring responses under time pressure",
+    "Analyse language and structure with precision",
+    "Use a wider, more accurate range of vocabulary and grammar",
+    "Speak confidently in formal and informal exam tasks",
+    "Manage exam timing, nerves and revision independently"
+  ],
+  "modules": [
+    { "title": "Diagnostic and target setting", "detail": "A full baseline paper, a written target and a personalised weekly practice plan." },
+    { "title": "Reading and language", "detail": "Comprehension strategies, inference, summary, language analysis and Use of English technique." },
+    { "title": "Writing clinic", "detail": "Planning, structure, register, accuracy and timed practice across exam-specific text types." },
+    { "title": "Listening, speaking and mocks", "detail": "Exam-style listening, discussion and presentation practice, plus two full mock windows with feedback." }
+  ],
+  "assessment": "Students sit a diagnostic at entry and at least two timed mocks per term. Written feedback identifies the next three actions to improve. Parents and students receive a termly progress report and can book a target-setting meeting.",
+  "materials": ["Exam-board aligned practice papers", "Writing clinic workbook", "Mock feedback sheet", "Revision plan"],
+  "faqs": [
+    {
+      "question": "Which exam boards do you prepare students for?",
+      "answer": "We prepare students for AQA and Edexcel GCSE English Language, Cambridge IGCSE First Language English, Cambridge B2 First and C1 Advanced, and IELTS Academic. Please tell us your board and target date when you enquire."
+    },
+    {
+      "question": "Can you enter candidates for the exam?",
+      "answer": "We are a preparation centre, not an exam centre. We will guide you to an approved local centre and help with the entry timetable, but exam entries are made through that centre."
+    }
+  ]
+}

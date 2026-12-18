@@ -1,0 +1,229 @@
+{
+  "currentTerm": "Spring Term 2027",
+  "terms": [
+    {
+      "name": "Spring Term 2027",
+      "starts": "11 January 2027",
+      "ends": "3 April 2027",
+      "halfTerm": "15–20 February 2027",
+      "enrolBy": "4 January 2027",
+      "status": "Enrolling now",
+      "weeks": "12 teaching weeks"
+    },
+    {
+      "name": "Summer Term 2027",
+      "starts": "19 April 2027",
+      "ends": "10 July 2027",
+      "halfTerm": "24–29 May 2027",
+      "enrolBy": "12 April 2027",
+      "status": "Enrolment opens February",
+      "weeks": "12 teaching weeks"
+    },
+    {
+      "name": "Autumn Term 2027",
+      "starts": "13 September 2027",
+      "ends": "11 December 2027",
+      "halfTerm": "25–30 October 2027",
+      "enrolBy": "6 September 2027",
+      "status": "Enrolment opens June",
+      "weeks": "12 teaching weeks"
+    }
+  ],
+  "notes": [
+    "Lessons run Monday to Saturday. There are no group classes on Sundays or public holidays.",
+    "Each term includes one catch-up workshop week for learners who have missed a lesson.",
+    "Timetables are confirmed at the point of enrolment. If a group is full, we will offer the nearest alternative or a waiting list place."
+  ],
+  "entries": [
+    {
+      "programmeSlug": "early-english",
+      "className": "Little Explorers",
+      "ages": "4–5",
+      "day": "Monday",
+      "time": "16:00–16:45",
+      "teacher": "Priya Raman",
+      "room": "Studio 1",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "early-english",
+      "className": "Little Explorers",
+      "ages": "4–5",
+      "day": "Wednesday",
+      "time": "16:00–16:45",
+      "teacher": "Priya Raman",
+      "room": "Studio 1",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "early-english",
+      "className": "Early Readers",
+      "ages": "5–6",
+      "day": "Tuesday",
+      "time": "16:00–16:45",
+      "teacher": "Mei-Ling Chen",
+      "room": "Studio 1",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "early-english",
+      "className": "Young Speakers",
+      "ages": "6–7",
+      "day": "Saturday",
+      "time": "10:00–10:45",
+      "teacher": "Priya Raman",
+      "room": "Studio 1",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "primary-english",
+      "className": "Primary Explorers",
+      "ages": "7–8",
+      "day": "Saturday",
+      "time": "09:30–10:30",
+      "teacher": "Daniel Whitmore",
+      "room": "Studio 2",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "primary-english",
+      "className": "Primary Builders",
+      "ages": "8–10",
+      "day": "Monday",
+      "time": "16:45–17:45",
+      "teacher": "Daniel Whitmore",
+      "room": "Studio 2",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "primary-english",
+      "className": "Primary Builders",
+      "ages": "8–10",
+      "day": "Wednesday",
+      "time": "16:45–17:45",
+      "teacher": "Daniel Whitmore",
+      "room": "Studio 2",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "primary-english",
+      "className": "Primary Achievers",
+      "ages": "10–11",
+      "day": "Tuesday",
+      "time": "17:00–18:00",
+      "teacher": "Mei-Ling Chen",
+      "room": "Studio 2",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "lower-secondary",
+      "className": "Foundations",
+      "ages": "11–12",
+      "day": "Monday",
+      "time": "17:00–18:15",
+      "teacher": "Lucas Ferreira",
+      "room": "Studio 3",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "lower-secondary",
+      "className": "Developing",
+      "ages": "12–13",
+      "day": "Tuesday",
+      "time": "18:15–19:30",
+      "teacher": "Lucas Ferreira",
+      "room": "Studio 3",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "lower-secondary",
+      "className": "Secure",
+      "ages": "13–14",
+      "day": "Saturday",
+      "time": "11:00–12:30",
+      "teacher": "Lucas Ferreira",
+      "room": "Studio 3",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "secondary-exam",
+      "className": "GCSE English Language",
+      "ages": "14–16",
+      "day": "Monday",
+      "time": "18:15–19:45",
+      "teacher": "James Holloway",
+      "room": "Studio 4",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "secondary-exam",
+      "className": "GCSE English Language",
+      "ages": "14–16",
+      "day": "Wednesday",
+      "time": "18:15–19:45",
+      "teacher": "James Holloway",
+      "room": "Studio 4",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "secondary-exam",
+      "className": "Cambridge B2 First",
+      "ages": "15–18",
+      "day": "Tuesday",
+      "time": "18:00–19:30",
+      "teacher": "James Holloway",
+      "room": "Studio 4",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "secondary-exam",
+      "className": "Cambridge C1 Advanced",
+      "ages": "16–18",
+      "day": "Saturday",
+      "time": "10:00–12:00",
+      "teacher": "Amara Okafor",
+      "room": "Studio 5",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "adult-english",
+      "className": "Adult General English",
+      "ages": "18+",
+      "day": "Tuesday",
+      "time": "19:00–20:30",
+      "teacher": "Sofia Marchetti",
+      "room": "Studio 5",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "adult-english",
+      "className": "Adult General English",
+      "ages": "18+",
+      "day": "Thursday",
+      "time": "19:00–20:30",
+      "teacher": "Sofia Marchetti",
+      "room": "Studio 5",
+      "status": "Enrolling"
+    },
+    {
+      "programmeSlug": "adult-english",
+      "className": "Business English",
+      "ages": "18+",
+      "day": "Monday",
+      "time": "19:00–20:30",
+      "teacher": "Sofia Marchetti",
+      "room": "Studio 5",
+      "status": "Limited places"
+    },
+    {
+      "programmeSlug": "adult-english",
+      "className": "IELTS Intensive",
+      "ages": "18+",
+      "day": "Saturday",
+      "time": "09:00–11:00",
+      "teacher": "James Holloway",
+      "room": "Studio 4",
+      "status": "Enrolling"
+    }
+  ]
+}
